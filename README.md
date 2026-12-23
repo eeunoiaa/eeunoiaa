@@ -9,7 +9,7 @@
 </div>
 <p align="center">
 ${
-\color{#9cdbda}6teen\
+\color{#9cdbda}7teen\
 \color{#2a599c}.✦ ݁˖\
 \color{#996783}any\
 \color{#9cdbda}pronouns .\
